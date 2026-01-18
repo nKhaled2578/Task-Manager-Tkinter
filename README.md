@@ -76,11 +76,11 @@ Focused on UI clarity and user experience
 ---
 ## 📸 Screenshots
 
-![Main Window](screenshots/main-window.png)
-![Task List View](screenshots/task-list-view.png)
-![Agenda Window](screenshots/agenda-window.png)
-![Big Agenda View](screenshots/big-agenda-view.png)
-![Main With Agenda](screenshots/main-with-agenda.png)
+![Main Window](Screenshots/main-window.png)
+![Task List View](Screenshots/task-list-view.png)
+![Agenda Window](Screenshots/agenda-window.png)
+![Big Agenda View](Screenshots/big-agenda-view.png)
+![Main With Agenda](Screenshots/main-with-agenda.png)
 
 ---
 ## Notes
@@ -109,4 +109,5 @@ Theme customization options
 
 Nourhan Khaled Elagami
 Computer Science Student – AI Track
+
 Python | GUI Applications | Problem Solving
